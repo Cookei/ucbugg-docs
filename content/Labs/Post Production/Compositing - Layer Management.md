@@ -7,7 +7,7 @@ There are a few different compositing programs you can explore, but for the sake
 Because some of you may have already had experience in using Adobe After Effects and because this is a pretty thorough lab, I have split this up into different parts, so you can easily skip ahead where needed and go back where you would like.
 
 > [!todo] Download Lab File
-> Because the file size is too large, please download the lab file at this Google Drive link:
+> Because the file size is too large, please download the lab file at this Google Drive link:  
 > https://drive.google.com/file/d/1u3IOS7dJ8-he2aNFGTX1LPmNowYSQpe0/view?usp=sharing
 
 # GETTING STARTED
